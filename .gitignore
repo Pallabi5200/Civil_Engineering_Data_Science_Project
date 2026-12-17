@@ -1,5 +1,6 @@
 # Ignore raw business documents containing proprietary data
 /PMPL/
+/RENEW/
 /ReNew/
 
 # Ignore OS-generated files
